@@ -1,0 +1,51 @@
+# One pair for each environment, so a chart always says whose data it shows.
+apiVersion: 1
+datasources:
+  - name: Logs shared-prod
+    uid: logs-shared-prod
+    type: loki
+    url: http://loki
+    jsonData: {httpHeaderName1: X-Scope-OrgID}
+    secureJsonData: {httpHeaderValue1: shared-prod}
+  - name: Metrics shared-prod
+    uid: metrics-shared-prod
+    type: prometheus
+    url: http://mimir/prometheus
+    jsonData: {httpHeaderName1: X-Scope-OrgID}
+    secureJsonData: {httpHeaderValue1: shared-prod}
+  - name: Logs development
+    uid: logs-development
+    type: loki
+    url: http://loki
+    jsonData: {httpHeaderName1: X-Scope-OrgID}
+    secureJsonData: {httpHeaderValue1: development}
+  - name: Metrics development
+    uid: metrics-development
+    type: prometheus
+    url: http://mimir/prometheus
+    jsonData: {httpHeaderName1: X-Scope-OrgID}
+    secureJsonData: {httpHeaderValue1: development}
+  - name: Logs production
+    uid: logs-production
+    type: loki
+    url: http://loki
+    jsonData: {httpHeaderName1: X-Scope-OrgID}
+    secureJsonData: {httpHeaderValue1: production}
+  - name: Metrics production
+    uid: metrics-production
+    type: prometheus
+    url: http://mimir/prometheus
+    jsonData: {httpHeaderName1: X-Scope-OrgID}
+    secureJsonData: {httpHeaderValue1: production}
+  - name: Logs staging
+    uid: logs-staging
+    type: loki
+    url: http://loki
+    jsonData: {httpHeaderName1: X-Scope-OrgID}
+    secureJsonData: {httpHeaderValue1: staging}
+  - name: Metrics staging
+    uid: metrics-staging
+    type: prometheus
+    url: http://mimir/prometheus
+    jsonData: {httpHeaderName1: X-Scope-OrgID}
+    secureJsonData: {httpHeaderValue1: staging}

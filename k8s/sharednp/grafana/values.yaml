@@ -1,0 +1,15 @@
+# Everything Grafana runs with in shared-nonprod.
+workload:
+  name: grafana
+  type: http
+  image:
+    repository: us-central1-docker.pkg.dev/pf-b62b8328-mgmt/workloads/grafana
+    tag: unpublished
+  replicas: 1
+  disk: true
+  resources:
+    requests: {cpu: 50m, memory: 320Mi}
+    limits: {cpu: 500m, memory: 768Mi}
+  env:
+    # Which environments it shows. See config/shared-nonprod/.
+    GF_PATHS_PROVISIONING: /config/shared-nonprod

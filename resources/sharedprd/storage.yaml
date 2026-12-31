@@ -1,0 +1,3 @@
+# What Grafana stores in shared-prod. The platform makes it, if its allowances permit it.
+disks:
+  grafana: 10Gi

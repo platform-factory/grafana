@@ -1,0 +1,15 @@
+# One pair for each environment, so a chart always says whose data it shows.
+apiVersion: 1
+datasources:
+  - name: Logs shared-nonprod
+    uid: logs-shared-nonprod
+    type: loki
+    url: http://loki
+    jsonData: {httpHeaderName1: X-Scope-OrgID}
+    secureJsonData: {httpHeaderValue1: shared-nonprod}
+  - name: Metrics shared-nonprod
+    uid: metrics-shared-nonprod
+    type: prometheus
+    url: http://mimir/prometheus
+    jsonData: {httpHeaderName1: X-Scope-OrgID}
+    secureJsonData: {httpHeaderValue1: shared-nonprod}

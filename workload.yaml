@@ -1,0 +1,8 @@
+name: grafana
+domain: observe
+runtime: http
+build:
+  # The official image with our settings. Nothing is compiled here.
+  language: none
+  version: "13.4.1"
+dependencies: []
