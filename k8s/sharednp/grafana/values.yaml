@@ -4,7 +4,7 @@ workload:
   type: http
   image:
     repository: us-central1-docker.pkg.dev/pf-b62b8328-mgmt/workloads/grafana
-    tag: unpublished
+    tag: de48039c6f03-20261231T074535Z
   replicas: 1
   disk: true
   resources:
